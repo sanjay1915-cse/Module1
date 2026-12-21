@@ -12,8 +12,20 @@ To write a Python program that reads two integers, creates a complex number usin
 6. Print the imaginary part of `x` using `x.imag`.
 
 ## 💻 Program
-Add Code Here
+```
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
+
+x = complex(a, b)
+
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+```
+
 
 ## Output
+<img width="1307" height="672" alt="Screenshot 2026-12-21 202321" src="https://github.com/user-attachments/assets/bfb04f55-df30-4d1a-9617-df8fc3a02131" />
 
 ## Result
+Thus, the Python program to create a complex number and display its real and imaginary parts was executed successfully.
